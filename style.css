@@ -9,7 +9,7 @@
   color: #573A37;
 }
 body{
-  background-image: url('./assets/bg-image.jpg');
+  background-image: url('./assets/bg-image.png');
   background-size: cover;
   font-family: 'Alice', serif;
 }
@@ -55,4 +55,12 @@ ul {
 }
 li {
   margin-top: 12px;
+}
+footer {
+  color: #F0E8C2;
+  text-align: center;
+  padding-bottom: 48px;
+}
+footer img {
+  vertical-align: middle;
 }
